@@ -12,7 +12,7 @@ GameObject:
   - component: {fileID: 3424406146880593279}
   - component: {fileID: 554178947429051254}
   m_Layer: 0
-  m_Name: Chunk_01
+  m_Name: Start_Chunk
   m_TagString: Ground
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
